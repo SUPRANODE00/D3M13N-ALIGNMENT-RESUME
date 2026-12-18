@@ -1,0 +1,36 @@
+name: Alignment / collaboration
+description: Collaborate with the D3M13N CAPSULECRAFT umbrella
+title: "[Alignment] "
+labels: ["alignment"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name or handle
+    validations:
+      required: true
+  - type: dropdown
+    id: compartment
+    attributes:
+      label: Compartment
+      options:
+        - Build
+        - Review
+        - Art / writing
+        - Civic / Houston Satanic Council
+        - Partner-in-union inquiry (adults, consent-first)
+    validations:
+      required: true
+  - type: textarea
+    id: work
+    attributes:
+      label: What you build / proof of work
+      description: Links to public work. No credentials, IDs, or private data.
+    validations:
+      required: true
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective in union and alignment
+    validations:
+      required: true

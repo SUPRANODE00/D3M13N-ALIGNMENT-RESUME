@@ -1,0 +1,29 @@
+name: Sponsorship
+description: Sponsor a Capsulecraft / Houston Satanic Council lane
+title: "[Sponsorship] "
+labels: ["sponsorship"]
+body:
+  - type: input
+    id: sponsor
+    attributes:
+      label: Sponsor name (as it may be recognized, with written confirmation)
+    validations:
+      required: true
+  - type: dropdown
+    id: lane
+    attributes:
+      label: Lane
+      options:
+        - Grounding (domains/hosting)
+        - Build (named repository)
+        - Umbrella (Houston Satanic Council)
+        - Training/union continuity
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Amounts and payment routes are agreed directly with Erik. Do not post payment details, credentials, or IDs.
+    validations:
+      required: true
